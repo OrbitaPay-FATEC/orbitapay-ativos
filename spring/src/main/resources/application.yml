@@ -1,5 +1,5 @@
 server:
-  port: 9003
+  port: ${PORT:9003}
 
 spring:
   application:
@@ -8,6 +8,7 @@ spring:
     uri: ${MONGODB_URI:mongodb://localhost:27018/orbita_ativos?directConnection=true}
 
 orbita:
+  segredo-interno: ${ORBITA_SEGREDO_INTERNO:}
   dados-iniciais: ${ORBITA_DADOS_INICIAIS:true}
   cotacoes:
     intervalo: 3s
